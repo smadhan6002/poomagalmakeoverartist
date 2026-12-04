@@ -1,0 +1,8 @@
+{
+  "name": "Poomagal Makeover Artist",
+  "description": "Luxury bridal makeup artistry studio and curated beauty storefront in Coimbatore, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
